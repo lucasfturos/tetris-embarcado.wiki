@@ -1,0 +1,5 @@
+<p>GOGONI, Ronaldo. Tetris 30 anos: o game da Mãe Rússia que conquistou o mundo. Meio Bit. Disponível em: <https://meiobit.com/arquivo/289280/tetris-30-anos-a-historia/>.  Acesso em: 28 de mar. de 2023.</p>
+<p>MAKYYAMA, Marcio. O que é o Arduino, para que serve, benefícios e projetos [Exemplos]. Victor Vision. Disponível em: <https://victorvision.com.br/blog/o-que-e-arduino/>. Acesso em: 15 de abr. de 2023.</p>
+<p>PORTO, Gabriella. Tetris. InfoEscola. Disponível em: <https://www.infoescola.com/curiosidades/tetris/>. Acesso em: 27 de mar. de 2023.</p>
+<p>SOUSA, Rainer Gonçalves. Origem do tetris. História do Mundo. Disponível em: <https://www.historiadomundo.com.br/idade-contemporanea/origem-do-tetris.htm>. Acesso em: 27 de mar. de 2023.</p>
+<p>SOUZA, Fabio. Comunicação I2C. Embarcados. Disponível em: <https://embarcados.com.br/comunicacao-i2c/>. Acesso em: 25 de abr. de 2023.</p>
