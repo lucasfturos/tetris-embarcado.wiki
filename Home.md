@@ -14,9 +14,9 @@
 | --------------------------- |:-----------:|:----------:|
 | Desenvolvimento do programa |      X      |	   X     |
 | Documentação do programa    |      X      |      X     |
-| Projeto do circuito         |      X      |            |
-| Simulação do circuito       |      X      |            |
+| Projeto do circuito         |      X      |      X     |
+| Simulação do circuito       |      X      |      X     |
 | Montagem do circuito        |      X      |      X     |
-| Documentação do circuito    |      X      |            |
+| Documentação do circuito    |      X      |      X     |
 | Testes do programa          |      X      |      X     |
 | Testes do circuito          |      X      |      X     |
