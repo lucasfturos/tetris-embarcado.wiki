@@ -1,1 +1,1 @@
-Welcome to the tetris-embarcado wiki!
+<p>Bem vindo a documentação do projeto 'Console portátil - tetris embarcado'.</p>
