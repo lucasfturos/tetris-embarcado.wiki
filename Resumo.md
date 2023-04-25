@@ -1,0 +1,4 @@
+<p>   A área de desenvolvimento de jogos é uma vertente da área da computação que é fundamentada por conceitos matemáticos, artístico, lógica computacional e uso de periféricos para interagir com o software. Também nesta área, temos a construção de equipamentos focados na interação e execução focadas nos jogos (ambientes embarcados). Por exemplo, consoles portáteis como o GameBoy ou que fazem parte da mobília da casa como o Playstation 5, são ambientes focados para este consumo de mídia. </p>
+<p>   Com isso, o intuito deste projeto é desenvolver um jogo baseado no clássico Tetris, e também projetar e montar um sistema embarcado (console portátil) utilizando um microcontrolador e alguns componentes elétricos para realizar a interação com o jogo.</p>
+
+<p>Palavras-chave: Desenvolvimento de jogos, Microcontrolador, Embarcado, Tetris.</p>
