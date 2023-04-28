@@ -15,6 +15,10 @@ Imagens utilizadas para a UI:
 
  - [User: DEZALB / Site: Pixabay](https://pixabay.com/pt/photos/r%c3%bassia-moscou-lugar-vermelho-igreja-1199330)
 
+Editor de imagens:
+
+ - [GIMP](https://www.gimp.org)
+
 ## Hardware
 
 Site onde estou fazendo as simulações do circuito:
