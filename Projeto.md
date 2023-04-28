@@ -11,4 +11,8 @@ Site utilizado para converter as imagens para BMP (bitmap) para a UI do projeto:
 
  - [image2cpp](https://javl.github.io/image2cpp)
 
+Imagens utilizadas para a UI:
+
+ - [User: DEZALB / Site: Pixabay](https://pixabay.com/pt/photos/r%c3%bassia-moscou-lugar-vermelho-igreja-1199330)
+
 
