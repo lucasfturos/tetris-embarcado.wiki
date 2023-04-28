@@ -15,4 +15,10 @@ Imagens utilizadas para a UI:
 
  - [User: DEZALB / Site: Pixabay](https://pixabay.com/pt/photos/r%c3%bassia-moscou-lugar-vermelho-igreja-1199330)
 
+## Hardware
+
+Site onde estou fazendo as simulações do circuito:
+
+ - [Projeto tetris-embarcado / Wokwi](https://wokwi.com/projects/362994773054940161)
+
 
