@@ -8,6 +8,7 @@ Para compilar o programa na sua Arduino IDE é necessário incluir as seguintes 
 ## Interface gráfica
 
 Na pasta img ficará todas as imagens e o backup do arquivo do GIMP.
+
 Site utilizado para converter as imagens para BMP (bitmap) para a UI do projeto:
 
  - [image2cpp](https://javl.github.io/image2cpp)
