@@ -23,8 +23,13 @@ Editor de imagens:
 
 ## Hardware
 
-Site onde estou fazendo as simulações do circuito:
+<p>O diagrama esta sendo feito no software <a href="https://www.simulide.com/p/home.html" target="_blank">SimulIDE</a>, ele foi utilizado como base para montar o circuito no simulador online e também para testes off-line (será feita alterações no diagrama caso for necessário):</p>
+
+<p><img width="80%" src="https://github.com/lucasfturos/tetris-embarcado/blob/f5b94076a8339a99df84befa65d6b670701c2d04/img/diagrama_do_circuito.png" alt="diagrama_do_circuito" /></p>
+
+<p>Site onde estou fazendo as simulações do circuito:</p>
 
  - [Projeto tetris-embarcado / Wokwi](https://wokwi.com/projects/362994773054940161)
+
 
 
