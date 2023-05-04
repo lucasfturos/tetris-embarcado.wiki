@@ -27,6 +27,9 @@ Editor de imagens:
 
 <p><img width="80%" src="https://github.com/lucasfturos/tetris-embarcado/blob/30793fb7afc322edccba8c1ce055cc4320f84015/img/diagrama_do_circuito.png" alt="diagrama_do_circuito" /></p>
 
+<p>Fonte: O autor.</p>
+
+<p>As letras presente nos botões do diagrama são mapas para agilizar os testes, ao invés de clicar com o mouse no botão, pode-se usar o teclas do teclado para efetuar o click</p>
 <p>Site onde estou fazendo as simulações do circuito:</p>
 
  - [Projeto tetris-embarcado / Wokwi](https://wokwi.com/projects/362994773054940161)
