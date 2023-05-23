@@ -25,7 +25,7 @@ Editor de imagens:
 
 <p>O diagrama esta sendo feito no software <a href="https://www.simulide.com/p/home.html" target="_blank">SimulIDE</a>, ele foi utilizado como base para montar o circuito no simulador online e também para testes off-line (será feita alterações no diagrama caso for necessário):</p>
 
-<p><img width="80%" src="https://github.com/lucasfturos/tetris-embarcado/blob/30793fb7afc322edccba8c1ce055cc4320f84015/img/diagrama_do_circuito.png" alt="diagrama_do_circuito" /></p>
+<p><img width="80%" src="https://github.com/lucasfturos/tetris-embarcado/blob/5a6b4f346672b16531ce58524b32e4492f6a1209/img/diagrama_do_circuito.png" alt="diagrama_do_circuito" /></p>
 
 <p>Fonte: O autor.</p>
 
